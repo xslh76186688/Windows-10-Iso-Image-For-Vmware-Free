@@ -1,9 +1,6 @@
 # Windows 10 Iso Image For Vmware Free Download
 
-📁 [Download Windows 10 Iso Image For Vmware >>](https://nxrf9btc.carlessmarshy.top/tmp/windows%2010%20iso%20image%20for%20vmware%20free)  
-  
-[DOWNLOAD NOW](https://nxrf9btc.carlessmarshy.top/tmp/windows%2010%20iso%20image%20for%20vmware%20free)  
-  
+📁 
   
   
   
